@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset=""UTF-8">
+        <meta name+"viewport"
+    content="width=device-width,initial-scale-1.0">
+         <meta name="description" content="Explore Egyptian history, ancient civilzation,landscape
+         culture,their religion and famous people.">
+         <title>DISCOVER EGYPT HISTORY AND CULTURE</title>
+         <style>
+            * {
+                margin:0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            html {
+                scroll-behaviour: smooth;
+            }
+            body{
+                font-family: Arial, sans-serif;
+                background: #f5f3ed;
+                color: #252525;
+                line-height: 1.7;
+            }
+            header{
+                background: #17251f;
+                color: white;
+                padding: 20px 8%;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+            header h1 {
+                 color: #e7c77d;
+                 font-size: 27px;
+            }
+            nav a {
+                color: white;
+                text-decoration: none;
+                font-size: 14px;
+            }
+            nav a:hover {
+                color: #e7c77d;
+            }
+            .hero {
+                min-height: 500px;
+                background:
+            linear-gradient(rgba(0,0,0,.48),rgba(0,0,0,.62)),
+            url("https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?w=1800")
+                   center/cover;
+                   display: flex;
+                   flex-direction: column;
+                   justify-content: center;
+                   align-items: center;
+                   text-align: center;
+                   color:white;
+                   padding: 40px 20px;
+            }
+            .hero h2 {
+                font-size: clamp(38px,7vw,65px);
+                margin-bottom: 15px;
+            }
+            .hero p {
+                max-width: 650px;
+                font-size: 18px;
+            }
+            .hero a {
+                display: inline-block;
+                margin-top: 25px;
+                background: #d5a94f;
+                color: #17251f;
+                padding: 12px 25px;
+                text-decoration: none;
+                border-radius: 5px;
+                font-weight: bold;
+            }
+            .section-title {
+                text-align: center;
+                font-size: 32px;
+                color: #233c31;
+                margin-bottom: 15px;
+            }
+            .intro {
+                text-align: center;
+                max-width: 800px;
+                margin: 0 auto 36px
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit,minmax(230px,1 fr));
+                gap: 23px;
+            }
+            .card {
+                background: white;
+                border-radius: 9px;
+                overflow: hidden;
+                box-shadow: 0 3px 12px rgba(0,0,0,.08);
+            }
+            .card img {
+                width: 100%;
+                height: 210px;
+                object-fit: cover;
+            }
+            .card-content {
+                padding: 20px;
+            }
+            .card h3 {
+                color: #9a702f;
+                margin-bottom: 9px;
+            }
+            .timeline {
+                max-width: 850px;
+                margin: auto;
+            }
+            .timeline-item {
+                background: white;
+                border-left: 5px solid #c69b4d;
+                padding: 22px;
+                margin-bottom: 18px;
+                border-radius: 5px;
+            }
+            .timeline-item h3 {
+                color: white;
+            }
+            .dark-section {
+                background: #1b2b23;
+                color: white;
+            }
+            .dark-section .section-title {
+                color: #e7c77d;
+            }
+            .facts {
+                 display: grid;
+                 grid-template-columns:
+                 repeat(auto-fit,minmax(160px,1 fr));
+                 gap: 15px;
+                 text-align: center;
+            }
+            .fact {
+                background: tgba(255,255,255,.09);
+                padding: 22px;
+                border-radius: 8px;
+            }
+            .fact h3 {
+                color: #e7c77d;
+                font-size: 23px;
+            }
+            .video-link {
+                display: inline-block;
+                background: #a47b35;
+                color: white;
+                padding: 11px 17px;
+                border-radius: 5px;
+                text-decoration: none;
+                margin-top: 15px;
+            }
+            .video-link:hover {
+                background: #75541f;
+            }
+            .sources a {
+                color: #e7c77d;
+            }
+            footer {
+                background: #111c17;
+                color: white;
+                text-align: center;
+                padding: 30px 15px;
+            }
+            @media(max-width:650px) {
+                header {
+                    justify-content: center;
+                    text-align: center;
+                }
+                nav {
+                    justify-content: center;
+                }
+                section {
+                    padding: 45px 6%;
+                }
+            }                
+         </style>
+    </head>
+    <body>
+        <header>
+            <h1>DISCOVERY OF EGYPT</h1>
+            <nav>
+            <a href="#home">Home</a>
+            <a href="#history">History</a>
+            <a href="#landmarks">Landmarks</a>
+            <a href="#landscapes">Landscapes</a>
+            <a href="people">People</a>
+            <a href="culture">Culture</a>
+            <a href="videos">Videos</a>
+            </nav>
+        </header>
+        <div class="hero" id="home">
+        <h2><i><b>Welcome to Egypt</b></i></h2>
+        <p>
+            Discover one of humanity's most remarkable civilisations.Explore ancient
+                 kingdoms,magnificent monuments,extraordinary people and beautiful landscapes.    
+        </p>
+        <a href="#history">EXPLORE EGYPTIAN HISTORY</a>
+        </div>
+        <section>
+            <h2 class="intro">
+            Egypt is one of the world's most historically important countries for its historically
+            important countries,known for its ancient civilisation,enormous monumnents,the river nile, deserts,
+            religious beliefs,modern cities and influence on world history.But Egypt is much more than pyramids
+            and mummmies;it is a country with a long,complicated history and a modern society of its own.
+            <p><u><i><b>IMPORTANT TRUTHS TO REMEMBER ABOUT EGYPT</b></i></u></p>
+            <Ol>
+                <li>Egypt is not an ancient civilisation;it is also a modern african country</li>
+                <li>The pyramids were not built by aliens;archaeological evidence shows organised
+                 human construction</li>
+                <li>Cleopatra was not the first Egyptian queen,and she was not the last person to
+                 influence Egypt's history</li>
+                <li>The famous mummy's curse became a world wide mystery after 
+                Tutankhamun's tomb was discovered in 1922</li>
+                <li>Ancient Egyptians imagined a dangerous after life</li>
+            </ol>
+            </section>
+            <section id="history" class="dark-section">
+                <h2 class="section-title">The History of Egypt</h2>
+                <p class="intro">
+                    EXPLORE THE MAJOR PERIODS THAT SHAPED EGYPTIAN CIVILISATION.
+                    </p>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <h3>1.predynastic Egypt</h3>
+                            <p>
+                                Communities developed agiculture,pottery,trade and organised
+                                settlements along the nile valley.
+                            </p>
+                        </div>
+                        <div class="timeline-item">
+                            <h3>2.Early Dynastic Period</h3>
+                            <p>
+                        Around 3100 BCE, upper and lower egypt became politically unified
+                           under an early leadership traditionally associated with Narmer.
+                        </p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>3.Old Kingdom</h3>
+                        <p>
+                            The Old kingdom is famous for the construction of major pyramids.The
+                         Great pyramid of <b><u>Giza</u></b>was built during the reign of <b><u>
+                          PHARAOH KHUFU.</u></b>
+                        </p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>4.Middle Kingdom</h3>
+                        <p>
+                            Egypt experienced renewed political stability,literary development,
+                        administrative organisation and major building projects.
+                    </p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>5.New Kingdom</h3>
+                        <p>
+                            This period saw powerful rulers such as Hatshepsut,Thutmosse III,
+                        Akhenaten,Tutankhamun and Ramesses II.Egypt became an influential regional
+                        power.    
+                        </p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>6.Late period and ptolematic Egypt</h3>
+                        <p>
+                            Egypt experienced periods of foreign rule amd political change.
+                        Alexander the great conquered Egypt in 332 BCE.The ptolematic dynasty 
+                        subsequently ruled the country.    
+                        </p>
+                    </div>
+                </section>
+                <!-- FAMOUS LANDMARKS -->
+                 <section id="landmarks">
+                    <h2 class="section-title">Famous Egyptian Landmarks</h2>
+                    <p classs="intro">
+                        Explore some of Egypt most remarkable historical and architectural
+                    sites.
+                    </p>
+                    <div class="grid">
+                        <div class="card">
+                            <img
+                    src="https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?=800"
+                                        alt="Egyptian pyramids and people"
+                                    >
+                                    <div class="card-content">
+                                        <h3><b><u>Great pyramid of Gizza</u></b></h3>
+                                        <p>
+                                            Built for Pharaoh khufu during the fourth dynasty,it is
+                                        the only surviving ancient wonder of the traditional seven wonders
+                                        list.
+                                        </p>
+                                    </div>   
+                        </div>
+                        <div class="card-content">
+                            <h3><u><b>Karnak Temple</b></u></h3>
+                            <p>
+                                A vast religious complex at Thebes,developed over many centuries by
+                            different Egyptian rulers
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img
+                src="https://images.unsplash.com/photo-1568322445389-f64ac2515020?w=800"
+                                                alt="Ancient Egyptian Monument"
+                                                >
+                                                <div class="card-content">
+                                                    <hs3><b><U>Valley of the Kings</u></b></hs3>
+                                <p>
+                                    A royal burial ground near luxor containing the tombs of many
+                                new kingdom pharaohs.
+                                </p>  
+                                    </div> 
+                    </div>
+                            <div class="card">
+                                <img
+                    src="https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?=800"
+                                        alt="Desert Landscape"
+                                        >
+                                        <div class="card-content">
+                                            <h3><b><u>Sahara Desert</u></b></h3>
+                                            <p>
+                                                The western desert forms part of the Sahara,with 
+                                            extensive sandy areas,rocky plateaus and oases
+                                            </p>
+                                        </div>
+                            </div>
+                            <div class="card">
+                                <img
+                        src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?W=800"
+                                      alt="coastal landscape"
+                                      >
+                                      <div class="card-content">
+                                        <h3><b><u>Red Sea Coast</u></b></h3>
+                                        <p>
+                                            Known for coral reefs,marine biodervisity,beaches and
+                                        coastal tourism. 
+                                        </p>
+                                      </div>
+                            </div>
+                            <div class="card">
+                                <img
+                    src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=800"
+                                     alt="Water Landscape"
+                                     >
+                                     <div class="card-content">
+                                        <h3><u><b>The Nile River</b></u></h3>
+                                        <p>
+                                            The Nile is central to Egypt's geography,agriculture,
+                                        settlements and historical developments.
+                                        </p>
+                                     </div>
+                            </div>
+                            <div class="card">
+                                <img
+                    src="https://images.unsplash,com/photo-1500530855697-b586d89ba3ee?w=800"
+                                       alt="Mountain Scenery"
+                                       >
+                                       <div class="card-content">
+                                        <h3><u><b>Sinai Peninsula</b></u></h3>
+                                        <P>
+                                            A reign of mountains,deserts and coastal environments
+                                        connecting northeastern Africa with Asia.
+                                        </P>
+                                       </div> 
+                            </div>
+                        </div>
+                 </section>
+                 <!-- FAMOUS PEOPLE -->
+                  <section id="people">
+                    <h2 class="section-title">
+                        Famous people in Egyptian History
+                    </h2>
+                    <p class="nitro">
+                        Meet some of the important historical figures associated with Egypt.
+                    </p>
+                    <div class="grid">
+                        <div class="card">
+                            <div class="card-content">
+                                <h3>Cleopatra VII</h3>
+                                <p>
+                                    The last last active ruler of the ptolematic dynasty.She was known
+                                for her political leadership and diplomatic leadership with diplomatic
+                                Roman leaders.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-content">
+                                <h3>Ramses II</h3>
+                                <p>
+                                    One of ancient Egypt's most prominent Pharaohs,remembered for monumental
+                                construction and his long reign.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-content">
+                                <h3>Hatshepsut</h3>
+                                <p>
+                                    A powerful female pharaoh who expanded trade and commissioned important 
+                                architectural projects.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-content">
+                                <h3>Tutankhamun</h3>
+                                <p>
+                                    A young pharaoh whose largely intact tomb was discovered by Horward Carter
+                                in 1922.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-content">
+                                <h3>Ahmed Zewail</h3>
+                                <p>
+                                    An Egyptian-born chemist who received the 1999 Nobel prize in Chemistry
+                                for his work in femtochemistry.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-content">
+                                <h3>Mohamed Salah</h3>
+                                <p>
+                                    An internationally recognized Egyptian footballer who has represented Egypt 
+                                at major international competitions.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                  </section>
+                  <!--Egyptian Culture -->
+                  <section id="culture"class=dark-section>
+                    <h2 class="setion-title">
+                        Egyptian culture and society
+                    </h2>
+                    <p class="intro">
+                        Egyptian society combines ancient heritage with modern Arab,African and Mediterranean
+                    influences.
+                    </p>
+                    <div class="grid">
+                        <div class="card">
+                            <div class="card-content">
+                                <h3>language</h3>
+                         <p>
+                             Modern standard Arabic is used in formal settings,while Egyptian
+                         Arabic is widely spoken in everyday communication.Coptic is also
+                         used in the coptic church's liturgy.
+                         </p>
+                    </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-content">
+                            <h3>Religion</h3>
+                            <p>
+                                Islam is the majority religion.Christianity,particularly coptic 
+                            Orthodox Christianity,has a long history in Egypt.
+                            </p>
+                        </div>
+                    </div> 
+                    <div class="card">
+                        <div class="card-content">
+                            <h3>Food</h3>
+                            <p>
+                                Popular Egyptian dishes include Koshari,ful medames,taameya,
+                            molokhia and traditional bread.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-content">
+                            <h3>Music and Art</h3>
+                            <p>
+                                Egypt has a rich musical and artistic tradition,including classical
+                            Arabic music,cinema,painting and traditional crafts.
+                            </p>
+                        </div>
+                    </div>
+                  </section>
+                  <!-- INTERESTING FACTS ---->
+                   <section>
+                    <h2 class="section-title">
+                        Interesting facts about Egypt
+                    </h2>
+                    <div class="facts">
+                        <iv class="fact">
+                            <h3>3100 BCE</h3>
+                            <p>
+                                Approximate date of early political unification.
+                            </p>
+                        </div>
+                        <div class="fact">
+                            <h3>Cairo</h3>
+                            <p>
+                                Capital city of Egypt.
+                            </p>
+                        </div>
+                        <div class="fact">
+                            <h3>Nile</h3>
+                            <p>
+                                One of the world's lomgest river sysytem.
+                            </p>
+                        </div>
+                        <div class="fact">
+                            <h3>Sinai</h3>
+                            <p>
+                                Egyptian territory geographical in Asia.
+                            </p>
+                        </div>
+                    </div>
+                   </section>
+                   <!-- VIDEO SECTION -->
+                    <section od="videos">
+                        <h2 class="'section-title">
+                            Explore Egypt through videos 
+                        </h2>
+                        <p class="intro">
+                            Explore historical documentaries,ancient monuments,Egyptian geography
+                        and modern Egyptian society.
+                        </p>
+                        <div class="grid">
+                            <div class="card">
+                                <div class="card-content">
+                                    <h3>Ancient Egyptian History</h3>
+                                    <p>
+                                        Explore the pharaohs,ancient kingdoms and major historical
+                                    and major historical evets.
+                                    </p>
+                                    <a 
+                                    class="video-link"
+                    href="https://www,youtube.com/results?search_query=ancient+egypt+documentary+history"
+                                                   target="_blank"
+                                                   rel="noopener"
+                                                   >
+                                                   Watch Videos
+                                                </a>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-content">
+                                    <h3>The Egyptian Pyramids</h3>
+                                    <p>
+                                        Discover the pyramids of Giza,their hstory and alrchitectures.
+                                    </p>
+                                    <a
+                                      class="video-link"
+                href="https://www.youtube.com/results?searc_query=gizza+pyramids+documentary" 
+                                         target="_blank"
+                                         rel="noopener"
+                                         >
+                                        </a>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-content">
+                                    <h3>Modern Egypt</h3>
+                                    <p>
+                                        Explore everyday life,culture,and modern Egyptian society.
+                                    </p>
+                                    <a
+                                    class="video-link"
+                href="https://www.youtube.com/results?searc_query=modern+egypt+documentary"
+                                            target="_blank"
+                                            rel="noopener"
+                                            >
+                                        </a>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-content">
+                                    <h3>Egyptian Landscapes</h3>
+                                    <p>
+                                        Discover the Nile,deserts,mountains,and Red sea
+                                    </p>
+                                    <a
+                                    class="Video-link"
+            href="https://www.youtube.com/results?search_query=egypt+travel+landscape+documentary"
+                                            target="_blank"
+                                            rel="noopener"
+                                            >
+                                            Watch Videos
+                                        </a>
+                                    
+                                </div>
+                            </div>
+                    </section>
+                    <!-- SOURCES AND FURTHER READING -->
+                     <section class="dark-section sources">
+                        <h2 class="section-title">
+                            Learn More About Egypt
+                        </h2>
+                        <p class="intro">
+                            Eplore these educational and historical resources for further
+                        </p>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <h3>Encyclopaedia Britannica</h3>
+                                <p>
+                                    Historical background and country information.
+                                </p>
+                                <a
+            href="https://www.britannica.com/place/Egypt"
+                                  target="_blank"
+                                  rel="noopener"
+                                  >
+                                  Explore Britannica
+                                </a>
+                            </div>
+
+
+                        </div>
+                        <div class="timeline-item">
+                            <h3>UNESCO</h3>
+                            <p>
+                                Egyptian World Heritage Sites.
+                            </p>
+                            <a
+        href="https://whc.unesco.org/en/stateparties/eg"
+                             target="_blank
+                             rel=noopener"
+                             >
+                            Explore UNESCO 
+                        </a>
+                        </div>
+                        <div class="timeline-item">
+                            <h3>Egyptian Ministry of Tourism</h3>
+                            <p>
+                                Official tourism information and destination.
+                            </p>
+                            <a
+                    href="https://www.egypt.travel/"
+                               target="_blank"
+                               rel="noopener"
+                               >
+                            Explore Egypt travel
+                        </a>
+                        </div> 
+                    </div>
+                     </section>
+                     <!-- FOOTER -->
+                      <footer>
+                        <h2>DISCOVER EGYPT</h2>
+                        <p>
+                            Exploring the history,people,culture,and landscapes of Egypt.
+                        </p>
+                        <p>Educational website project</p>
+                        <p>&copy; 2026 Discover Egypt</p>
+                      </footer>
+                      <!-- JAVASCRIPT -->
+                       <script>
+                        document.queryselectorAll('nava').forEach(link => {
+                            link .addEventListener('click',function(event) {
+                                const target = 
+                                document.queryselector(
+                                    this.getAttribute('href')
+                                );
+                                if (target) {
+                                    event.preventDefault();
+                                    target.scrollIntoview({
+                                        behaviour: 'smooth'
+                                    });
+                                }
+                            });
+                        });
+                       </script>
+
+
+
+    </body>
+</html>
